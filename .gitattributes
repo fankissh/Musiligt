@@ -1,0 +1,4 @@
+*.woff2 binary
+*.png binary
+*.smali text eol=lf
+*.html text eol=lf
